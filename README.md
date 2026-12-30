@@ -1,135 +1,22 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:24131F,45:713B52,100:C18B9B&text=YOUSSRA%20OUZAHRA&fontSize=52&fontColor=FFF4F0&fontAlignY=40&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20CREATIVE%20MIND&descSize=16&descAlignY=60"/>
+<h1>Hi there! 👋 I'm Youssra</h1>
+
+<img src="https://github.com/youssra30.png"
+width="115"
+style="border-radius:50%;"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=2800&pause=900&color=C18B9B&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+space+%E2%9C%A8;I+am+a+Full+Stack+Developer;Passionate+about+Web+Development;Building.+Learning.+Creating.+Growing." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=bold&size=35&duration=3000&pause=1000&color=B52B45&center=true&vCenter=true&width=650&lines=Youssra+Ouzahra;Full+Stack+Web+Developer;Welcome+to+my+Digital+World+%E2%99%A5"/>
 
-<br/><br/>
+<h3>Full Stack Web Developer | Morocco 🇲🇦</h3>
 
-<img src="https://komarev.com/ghpvc/?username=youssra30&style=for-the-badge&color=713B52&label=CURIOUS+VISITORS"/>
+<p>
+Turning ideas into beautiful digital experiences.
+</p>
 
-</div>
-
-<br/>
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-## 01 / THE DEVELOPER
-
-Hello, I'm **Youssra Ouzahra**.
-
-A Full Stack Web Developer from Morocco 🇲🇦
-
-🎓 DTS in Digital Development – Full Stack.
-
-I enjoy transforming ideas into digital experiences through clean interfaces, functional applications and continuous learning.
-
-**My philosophy?**
-
-*Stay curious. Keep creating. Never stop growing.*
-
-</td>
-<td width="40%" align="center">
-
-<img src="https://github.com/youssra30.png" width="190" alt="Youssra GitHub profile picture"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/MOROCCO-713B52?style=for-the-badge"/>
-<br/>
-<img src="https://img.shields.io/badge/FULL_STACK_DEVELOPER-C18B9B?style=for-the-badge"/>
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-## 02 / THE ARSENAL
-
-*Tools, technologies & creativity.*
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,laravel,mysql,mongodb,git,github,vscode&theme=dark&perline=6"/>
-
-<br/><br/>
-
-| FRONTEND | BACKEND | DATABASE |
-|:---:|:---:|:---:|
-| HTML & CSS | PHP | MySQL |
-| JavaScript | Laravel | MongoDB |
-| React.js | REST API | |
-
-</div>
-
----
-
-## 03 / SELECTED WORKS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/PROJECT_01-713B52?style=for-the-badge"/>
-
-### 🚘 Auto Maroc
-
-A modern car rental web application.
-
-**Built with**
-
-React.js · Laravel · MySQL
-
-<a href="https://github.com/youssra30/auto-maroc">
-<img src="https://img.shields.io/badge/Explore_Project-C18B9B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/PROJECT_02-713B52?style=for-the-badge"/>
-
-### 📂 Archive Management
-
-A collaborative web application for digital archive management.
-
-**Built with**
-
-React.js · Laravel · MySQL
-
-<a href="https://github.com/youssra30?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_Projects-C18B9B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-## 04 / THE GITHUB JOURNEY
-
-*Every contribution tells a story.*
-
-<br/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=youssra30&show_icons=true&hide_border=true&bg_color=24131F&title_color=E7B7C2&icon_color=C18B9B&text_color=FFF4F0"/>
-
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=youssra30&hide_border=true&background=24131F&ring=C18B9B&fire=E7B7C2&currStreakLabel=E7B7C2&sideLabels=FFF4F0&dates=C18B9B"/>
-
-<br/><br/>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=youssra30&bg_color=24131F&color=E7B7C2&line=C18B9B&point=FFFFFF&area=true&hide_border=true"/>
+<img src="https://komarev.com/ghpvc/?username=youssra30&label=PROFILE+VIEWS&color=8B1E35&style=flat-square"/>
 
 </div>
 
@@ -137,20 +24,135 @@ React.js · Laravel · MySQL
 
 <div align="center">
 
-## 05 / BEYOND THE CODE
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:350D19,50:8B1E35,100:D94B64&height=180&section=header&text=CODE%20%7C%20CREATE%20%7C%20REPEAT&fontSize=28&fontColor=FFF5F0&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=20&duration=3500&pause=1200&color=C18B9B&center=true&vCenter=true&width=600&lines=Curiosity+is+my+superpower.;Creativity+is+my+language.;Every+line+of+code+is+a+new+possibility."/>
+</div>
 
-<br/><br/>
+## 🍒 About Me
+
+- 🎓 DTS Graduate — Digital Development, Full Stack.
+- 💻 Passionate about Web Development.
+- 🌷 Interested in building modern web applications.
+- 🚀 Working with React.js and Laravel.
+- 📚 Always learning and improving my skills.
+- 🇲🇦 Based in Morocco.
+
+---
+
+## 🖤 Connect With Me
+
+<div align="center">
 
 <a href="https://github.com/youssra30">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-713B52?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-My_Profile-8B1E35?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+</div>
+
+---
+
+## 🍒 Languages & Tools
+
+<div align="center">
+
+### ✦ Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark"/>
 
 <br/><br/>
 
-**THANK YOU FOR EXPLORING MY WORLD ♡**
+### ✦ Backend Development
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:24131F,50:713B52,100:C18B9B&section=footer"/>
+<img src="https://skillicons.dev/icons?i=php,laravel&theme=dark"/>
+
+<br/><br/>
+
+### ✦ Database & Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=dark"/>
+
+</div>
+
+---
+
+## 💻 Technical Skills
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/HTML5-B52B45?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-8B1E35?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-350D19?style=for-the-badge&logo=javascript&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/React-8B1E35?style=for-the-badge&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-B52B45?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/PHP-350D19?style=for-the-badge&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/Laravel-B52B45?style=for-the-badge&logo=laravel&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/MySQL-8B1E35?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-350D19?style=for-the-badge&logo=mongodb&logoColor=white"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Git-B52B45?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-350D19?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-8B1E35?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+| Project | Description | Technologies |
+|:---:|:---|:---|
+| 🚗 Auto Maroc | Car Rental Web Application | React, Laravel, MySQL |
+| 📁 Archive Management | Digital Archive Management | React, Laravel, MySQL |
+
+</div>
+
+---
+
+## 📊 My GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=youssra30&show_icons=true&hide_border=true&bg_color=1C1014&title_color=E65B76&icon_color=E65B76&text_color=FFF0F2"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=youssra30&hide_border=true&background=1C1014&ring=E65B76&fire=B52B45&currStreakLabel=E65B76&sideLabels=FFF0F2&dates=D9A0AA"/>
+
+<br/><br/>
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssra30&layout=compact&hide_border=true&bg_color=1C1014&title_color=E65B76&text_color=FFF0F2"/>
+
+</div>
+
+---
+
+## 🌹 My Coding Activity
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=youssra30&bg_color=1C1014&color=E65B76&line=B52B45&point=FFF0F2&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<h2>🍒 Thanks for visiting my profile!</h2>
+
+<h3>Dream Big. Code Better. Stay Creative. ♡</h3>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:350D19,50:8B1E35,100:D94B64&height=120&section=footer"/>
 
 </div>
