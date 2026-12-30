@@ -1,158 +1,188 @@
-<div align="center">
+\<div align="center">
 
-<h1>Hi there! 👋 I'm Youssra</h1>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:713B52,50\:A77B91,100\:E7C5CF&height=200&section=header&text=Youssra%20Ouzahra&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20WEB%20DEVELOPER&descAlignY=60&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:713B52,50\:A77B91,100\:E7C5CF\&height=200\&section=header\&text=Youssra%20Ouzahra\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=FULL%20STACK%20WEB%20DEVELOPER\&descAlignY=60\&descSize=18)"/>
 
-<img src="https://github.com/youssra30.png"
-width="115"
-style="border-radius:50%;"/>
+\<br/>
 
-<br/>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Georgia&weight=500&size=23&duration=2500&pause=900&color=A77B91&center=true&vCenter=true&width=650&lines=Hello+World!+I](https://readme-typing-svg.herokuapp.com?font=Georgia\&weight=500\&size=23\&duration=2500\&pause=900\&color=A77B91\&center=true\&vCenter=true\&width=650\&lines=Hello+World!+I)'m+Youssra+%F0%9F%8C%B7;Welcome+to+my+digital+world+%E2%9C%A8;Full+Stack+Web+Developer+%F0%9F%92%BB;I+turn+ideas+into+reality+%F0%9F%9A%80;Code+with+passion.+Create+with+purpose." />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=bold&size=35&duration=3000&pause=1000&color=B52B45&center=true&vCenter=true&width=650&lines=Youssra+Ouzahra;Full+Stack+Web+Developer;Welcome+to+my+Digital+World+%E2%99%A5"/>
+\<br/>\<br/>
 
-<h3>Full Stack Web Developer | Morocco 🇲🇦</h3>
+\<img src="[https://komarev.com/ghpvc/?username=youssra30&label=PROFILE%20VISITORS&color=A77B91&style=for-the-badge](https://komarev.com/ghpvc/?username=youssra30\&label=PROFILE%20VISITORS\&color=A77B91\&style=for-the-badge)"/>
 
-<p>
-Turning ideas into beautiful digital experiences.
-</p>
+\<br/>\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=youssra30&label=PROFILE+VIEWS&color=8B1E35&style=flat-square"/>
+\<a href="[https://github.com/youssra30](https://github.com/youssra30)">
+\<img src="[https://img.shields.io/badge/Explore_My_GitHub-713B52?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_My_GitHub-713B52?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:350D19,50:8B1E35,100:D94B64&height=180&section=header&text=CODE%20%7C%20CREATE%20%7C%20REPEAT&fontSize=28&fontColor=FFF5F0&animation=fadeIn"/>
+# ♡ A LITTLE INTRODUCTION ♡
 
-</div>
+\</div>
 
-## 🍒 About Me
+\<table>
+\<tr>
+\<td width="65%" valign="top">
 
-- 🎓 DTS Graduate — Digital Development, Full Stack.
-- 💻 Passionate about Web Development.
-- 🌷 Interested in building modern web applications.
-- 🚀 Working with React.js and Laravel.
-- 📚 Always learning and improving my skills.
-- 🇲🇦 Based in Morocco.
+### Hey there! I'm Youssra 👋
 
----
+I'm a **Full Stack Web Developer** from Morocco 🇲🇦
 
-## 🖤 Connect With Me
+🎓 DTS — Digital Development, Full Stack.
 
-<div align="center">
+💻 Passionate about creating modern web applications.
 
-<a href="https://github.com/youssra30">
-<img src="https://img.shields.io/badge/GitHub-My_Profile-8B1E35?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+🌱 Always learning and exploring new technologies.
 
-</div>
+✨ I love combining creativity with technology.
 
----
+🚀 Currently working on improving my development skills and building meaningful projects.
 
-## 🍒 Languages & Tools
+\</td>
+\<td width="35%" align="center">
 
-<div align="center">
+\<img src="[https://github.com/youssra30.png](https://github.com/youssra30.png)" width="170" style="border-radius:50%;" alt="Youssra's GitHub avatar"/>
 
-### ✦ Frontend Development
+\<br/>\<br/>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark"/>
+**Dreamer by heart.**
 
-<br/><br/>
+**Developer by passion.**
 
-### ✦ Backend Development
-
-<img src="https://skillicons.dev/icons?i=php,laravel&theme=dark"/>
-
-<br/><br/>
-
-### ✦ Database & Tools
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=dark"/>
-
-</div>
+\</td> \</tr> \</table>
 
 ---
 
-## 💻 Technical Skills
+\<div align="center">
 
-<div align="center">
+# ✧ MY DEVELOPER TOOLKIT ✧
 
-<img src="https://img.shields.io/badge/HTML5-B52B45?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-8B1E35?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-350D19?style=for-the-badge&logo=javascript&logoColor=white"/>
+*The technologies I use to bring ideas to life.*
 
-<br/>
+\<br/>
 
-<img src="https://img.shields.io/badge/React-8B1E35?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-B52B45?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+### 🎨 Frontend
 
-<br/>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=light](https://skillicons.dev/icons?i=html,css,js,react,tailwind\&theme=light)"/>
 
-<img src="https://img.shields.io/badge/PHP-350D19?style=for-the-badge&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/Laravel-B52B45?style=for-the-badge&logo=laravel&logoColor=white"/>
+\<br/>\<br/>
 
-<br/>
+### ⚙️ Backend
 
-<img src="https://img.shields.io/badge/MySQL-8B1E35?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-350D19?style=for-the-badge&logo=mongodb&logoColor=white"/>
+\<img src="[https://skillicons.dev/icons?i=php,laravel&theme=light](https://skillicons.dev/icons?i=php,laravel\&theme=light)"/>
 
-<br/>
+\<br/>\<br/>
 
-<img src="https://img.shields.io/badge/Git-B52B45?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-350D19?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-8B1E35?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+### 🗄️ Database & Tools
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=light](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode\&theme=light)"/>
+
+\</div>
 
 ---
 
-## 🚀 Featured Projects
+\<div align="center">
 
-<div align="center">
+# ♡ THINGS I'VE BUILT ♡
 
-| Project | Description | Technologies |
-|:---:|:---|:---|
-| 🚗 Auto Maroc | Car Rental Web Application | React, Laravel, MySQL |
-| 📁 Archive Management | Digital Archive Management | React, Laravel, MySQL |
+*Every project is another step in my journey.*
 
-</div>
+\</div>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3 align="center">🚗 Auto Maroc\</h3>
+
+\<div align="center">
+
+A modern car rental web application designed to provide a smooth user experience.
+
+\<br/>
+
+\<img src="[https://img.shields.io/badge/React.js-A77B91?style=flat-square&logo=react&logoColor=white](https://img.shields.io/badge/React.js-A77B91?style=flat-square\&logo=react\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Laravel-713B52?style=flat-square&logo=laravel&logoColor=white](https://img.shields.io/badge/Laravel-713B52?style=flat-square\&logo=laravel\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MySQL-D8A7B1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-D8A7B1?style=flat-square\&logo=mysql\&logoColor=white)"/>
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/youssra30/auto-maroc](https://github.com/youssra30/auto-maroc)">
+
+\<img src="[https://img.shields.io/badge/VIEW_PROJECT-713B52?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-713B52?style=for-the-badge\&logo=github\&logoColor=white)"/>
+
+\</a>
+
+\</div>
+
+\</td>
+
+\<td width="50%" valign="top">
+
+\<h3 align="center">📁 Archive Management\</h3>
+
+\<div align="center">
+
+A collaborative web application developed to organize and manage digital archives.
+
+\<br/>
+
+\<img src="[https://img.shields.io/badge/React.js-A77B91?style=flat-square&logo=react&logoColor=white](https://img.shields.io/badge/React.js-A77B91?style=flat-square\&logo=react\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Laravel-713B52?style=flat-square&logo=laravel&logoColor=white](https://img.shields.io/badge/Laravel-713B52?style=flat-square\&logo=laravel\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MySQL-D8A7B1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-D8A7B1?style=flat-square\&logo=mysql\&logoColor=white)"/>
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/youssra30?tab=repositories](https://github.com/youssra30?tab=repositories)">
+
+\<img src="[https://img.shields.io/badge/EXPLORE_REPOSITORIES-713B52?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_REPOSITORIES-713B52?style=for-the-badge\&logo=github\&logoColor=white)"/>
+
+\</a>
+
+\</div>
+
+\</td> \</tr> \</table>
 
 ---
 
-## 📊 My GitHub Statistics
+\<div align="center">
 
-<div align="center">
+# ✨ MY GITHUB WORLD ✨
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=youssra30&show_icons=true&hide_border=true&bg_color=1C1014&title_color=E65B76&icon_color=E65B76&text_color=FFF0F2"/>
+\<br/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=youssra30&hide_border=true&background=1C1014&ring=E65B76&fire=B52B45&currStreakLabel=E65B76&sideLabels=FFF0F2&dates=D9A0AA"/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=youssra30&show_icons=true&hide_border=true&bg_color=FFF9F5&title_color=713B52&icon_color=A77B91&text_color=49343D](https://github-readme-stats.vercel.app/api?username=youssra30\&show_icons=true\&hide_border=true\&bg_color=FFF9F5\&title_color=713B52\&icon_color=A77B91\&text_color=49343D)"/>
 
-<br/><br/>
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=youssra30&hide_border=true&background=FFF9F5&ring=A77B91&fire=713B52&currStreakLabel=713B52](https://github-readme-streak-stats.herokuapp.com/?user=youssra30\&hide_border=true\&background=FFF9F5\&ring=A77B91\&fire=713B52\&currStreakLabel=713B52)"/>
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssra30&layout=compact&hide_border=true&bg_color=1C1014&title_color=E65B76&text_color=FFF0F2"/>
+\<br/>\<br/>
 
-</div>
+\<img width="65%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=youssra30&layout=compact&hide_border=true&bg_color=FFF9F5&title_color=713B52&text_color=49343D](https://github-readme-stats.vercel.app/api/top-langs/?username=youssra30\&layout=compact\&hide_border=true\&bg_color=FFF9F5\&title_color=713B52\&text_color=49343D)"/>
 
----
+\<br/>\<br/>
 
-## 🌹 My Coding Activity
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=youssra30&bg_color=fff9f5&color=713b52&line=a77b91&point=713b52&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=youssra30\&bg_color=fff9f5\&color=713b52\&line=a77b91\&point=713b52\&area=true\&hide_border=true)"/>
 
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=youssra30&bg_color=1C1014&color=E65B76&line=B52B45&point=FFF0F2&area=true&hide_border=true"/>
-
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<h2>🍒 Thanks for visiting my profile!</h2>
+# 💌 LET'S CONNECT
 
-<h3>Dream Big. Code Better. Stay Creative. ♡</h3>
+\<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:350D19,50:8B1E35,100:D94B64&height=120&section=footer"/>
+\<a href="[https://github.com/youssra30](https://github.com/youssra30)">
+\<img src="[https://img.shields.io/badge/GitHub-713B52?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-713B52?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-</div>
+\<br/>\<br/>
+
+### "She believed she could, so she coded it." ♡
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:713B52,50\:A77B91,100\:E7C5CF&height=120&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:713B52,50\:A77B91,100\:E7C5CF\&height=120\&section=footer\&animation=fadeIn)"/>
+
+\</div>
