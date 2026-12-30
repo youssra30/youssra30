@@ -2,13 +2,21 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B1719,50:713B40,100:C49A86&height=190&section=header&text=YOUSSRA%20OUZAHRA&fontSize=43&fontColor=F8EDE3&animation=fadeIn&fontAlignY=40&desc=FULL%20STACK%20WEB%20DEVELOPER&descSize=16&descAlignY=62" width="100%"/>
 
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=20&duration=3000&pause=1000&color=713B40&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile+%E2%99%A1;Full+Stack+Web+Developer;Turning+Ideas+Into+Reality;Always+Learning+%26+Growing"/>
+
 </div>
+
+<br/>
 
 <table>
 <tr>
 <td width="32%" valign="top" align="center">
 
-<img src="./assets/avatar.png" width="190" alt="Youssra - Hijabi Developer Avatar"/>
+<img src="./avatar%201.png" width="190" alt="Youssra Developer Pixel Art Avatar"/>
+
+<br/><br/>
 
 # Youssra Ouzahra
 
@@ -18,7 +26,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=youssra30&color=713B40&style=flat-square&label=Profile+Views"/>
+<img src="https://komarev.com/ghpvc/?username=youssra30&color=713B40&style=flat-square&label=PROFILE+VIEWS"/>
 
 <br/><br/>
 
@@ -38,7 +46,7 @@ Hello! I'm **Youssra Ouzahra** 👋
 
 A passionate Full Stack Web Developer from Morocco.
 
-🎓 DTS — Digital Development, Full Stack.
+🎓 **Education:** DTS — Digital Development, Full Stack.
 
 💻 Interested in Frontend and Backend Development.
 
@@ -64,11 +72,11 @@ A passionate Full Stack Web Developer from Morocco.
 
 <div align="center">
 
-### FRONTEND
+### FRONTEND DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=light"/>
 
-### BACKEND
+### BACKEND DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=php,laravel&theme=light"/>
 
@@ -84,6 +92,7 @@ A passionate Full Stack Web Developer from Morocco.
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
 ### 🚗 Auto Maroc
@@ -96,6 +105,8 @@ A modern car rental web application with booking and management features.
 <img src="https://img.shields.io/badge/Laravel-713B40?style=flat-square&logo=laravel&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-9B7565?style=flat-square&logo=mysql&logoColor=white"/>
 
+<br/>
+
 <a href="https://github.com/youssra30/auto-maroc">↗ Explore Project</a>
 
 </td>
@@ -104,7 +115,7 @@ A modern car rental web application with booking and management features.
 
 ### 📁 Archive Management
 
-A collaborative web application for organizing and managing digital archives.
+A collaborative web application developed for organizing and managing digital archives.
 
 **Technologies:**
 
@@ -112,9 +123,12 @@ A collaborative web application for organizing and managing digital archives.
 <img src="https://img.shields.io/badge/Laravel-713B40?style=flat-square&logo=laravel&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-9B7565?style=flat-square&logo=mysql&logoColor=white"/>
 
+<br/>
+
 <a href="https://github.com/youssra30?tab=repositories">↗ Explore Repositories</a>
 
 </td>
+
 </tr>
 </table>
 
@@ -140,11 +154,31 @@ A collaborative web application for organizing and managing digital archives.
 
 ---
 
+## ♡ CURRENT FOCUS
+
+<div align="center">
+
+🌱 Improving my Full Stack Development skills.
+
+💻 Practicing React, Laravel and JavaScript.
+
+🚀 Building projects and growing my portfolio.
+
+🎯 Looking for new opportunities in Web Development.
+
+</div>
+
+---
+
 <div align="center">
 
 ### ✧ DREAM. DEVELOP. CREATE. ✧
 
 *Every line of code is a new opportunity.*
+
+<br/>
+
+**Thank you for visiting my profile! ♡**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B1719,50:713B40,100:C49A86&height=110&section=footer" width="100%"/>
 
