@@ -1,86 +1,34 @@
-<h1 align="center">Hi 👋, I'm Youssra Ouzahra</h1>
+<div align="center">
 
-<h3 align="center">
-  Full Stack Web Developer | Morocco 🇲🇦
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0F172A,50:312E81,100:06B6D4&text=YOUSSRA%20OUZAHRA&fontColor=FFFFFF&fontSize=55&fontAlignY=45&desc=FULL%20STACK%20WEB%20DEVELOPER&descAlignY=65&descSize=18&animation=fadeIn" width="100%"/>
 
-<p align="center">
-  Passionate about building modern, responsive
-  and user-friendly web applications.
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;React+%7C+Laravel+Developer;Always+Learning+New+Things" />
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;React.js+%7C+Laravel+%7C+PHP;Building+Modern+Web+Applications;Learning+%26+Growing+Every+Day" />
 
----
+<br/>
 
-## 👩‍💻 About Me
+<a href="https://github.com/youssra30">
+<img src="https://img.shields.io/badge/GitHub-Profile-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-- 🎓 DTS in Digital Development – Full Stack
-- 💻 Interested in Web Development
-- 🌱 Improving my skills in React.js and Laravel
-- 🚀 Building modern web applications
-- 🇲🇦 Based in Morocco
-- 🎯 Looking for my first professional opportunity
+<img src="https://komarev.com/ghpvc/?username=youssra30&style=for-the-badge&color=0891B2"/>
+
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👩‍💻 ABOUT ME
 
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
-</p>
-
-### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=php,laravel" />
-</p>
-
-### Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 📁 Archive Management System
-A web application developed to manage and organize digital archives.
-
-**Technologies:** React.js, Laravel, MySQL
-
-### 🚗 Auto Maroc
-A car rental web application with a modern interface and management features.
-
-**Technologies:** React.js, Laravel, MySQL
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=youssra30&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=youssra30&theme=tokyonight" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/youssra30">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
----
-
-<h3 align="center">
-  ✨ Code. Learn. Build. Repeat. ✨
-</h3>
+```javascript
+const youssra = {
+    name: "Youssra Ouzahra",
+    location: "Morocco 🇲🇦",
+    role: "Full Stack Web Developer",
+    education: "DTS - Digital Development",
+    frontend: ["HTML", "CSS", "JavaScript", "React.js"],
+    backend: ["PHP", "Laravel"],
+    databases: ["MySQL", "MongoDB"],
+    currentlyLearning: ["Advanced React", "Laravel"],
+    goal: "Building useful and impactful applications"
+};
